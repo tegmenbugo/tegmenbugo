@@ -1,6 +1,6 @@
 # Hi, I'm Battal Bugra Karatas 👋
 
-**Management Information Systems student at Istanbul University | Aspiring Data & Business Intelligence Analyst**
+**Management Information Systems student at Istanbul University | Aspiring Data & Business Analyst and BI Specialist**
 
 I enjoy turning raw data into insights that guide business decisions and improve profitability. I'm in my final year of MIS at Istanbul University (graduating May 2027), and I'm looking for **internship and graduate opportunities in business analytics, data analytics and BI**.
 
