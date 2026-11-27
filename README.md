@@ -82,7 +82,7 @@ My goal now is to bring analytical thinking and clear communication to a busines
 - 📜 **Google Data Analytics Professional Certificate** sahibiyim ve **McKinsey & Company Forward Program**'ı tamamladım.
 - 💼 Sca Social'da proje yönetimi stajı yaptım. 2026 yazında ABD'de FlyRank AI'da makine öğrenmesi stajyeri olarak ve The Hershey Company'de misafir hizmetlerinde çalıştım.
 - 🛠️ SQL, Excel ve Tableau (orta), Power BI (giriş), PHP (giriş-orta), Docker (giriş), Python, R, Git ve Jira kullanıyorum.
-- 🌍 Türkçe (anadil), İngilizce (B2+/C1, Duolingo 125), Almanca (A1)
+- 🌍 Türkçe (anadil), İngilizce (C1), Almanca (A1)
 - 🎯 **İş analitiği, veri analitiği ve BI** alanlarında staj ve iş fırsatları arıyorum.
 
 </details>
