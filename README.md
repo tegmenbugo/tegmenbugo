@@ -58,7 +58,7 @@ My goal now is to bring analytical thinking and clear communication to a busines
 ## 🌍 Languages
 
 - **Turkish:** native
-- **English:** advanced (B2+/C1, Duolingo English Test 125)
+- **English:** advanced (C1)
 - **German:** beginner (A1)
 
 ## 📊 GitHub stats
