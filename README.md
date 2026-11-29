@@ -73,7 +73,7 @@ My goal now is to bring analytical thinking and clear communication to a busines
 <details>
 <summary><b>🇹🇷 Türkçe</b></summary>
 
-### Merhaba, ben Battal Bugra Karatas 👋
+### Merhaba, ben Battal Buğra Karataş 👋
 
 İstanbul Üniversitesi **Yönetim Bilişim Sistemleri** son sınıf öğrencisiyim (2022'de başladım, Mayıs 2027'de mezun oluyorum). Veriden anlam çıkarıp şirketlerin kararlarına yön vermeyi ve kârlılıklarını artırmalarına katkı sağlamayı seviyorum.
 
